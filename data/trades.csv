@@ -593,3 +593,6 @@ trade_id,date,symbol,session,regime,gravity,velocity,htf_bias,air_pocket,mae,mfe
 592,2026-12-10,US30,NY,2,0,26,0,44,457.0,342.0,,Crime Scene #592 - NY Open auto
 593,2026-12-09,US30,NY,2,33,28,-1,39,41.0,390.0,,Crime Scene #593 - NY Open auto
 594,2026-12-10,US30,NY,2,0,26,0,44,457.0,342.0,,Crime Scene #594 - NY Open auto
+595,2026-12-09,US30,NY,2,33,26,-1,39,41.0,390.0,,Crime Scene #595 - NY Open auto
+596,2026-12-10,US30,NY,2,0,25,0,44,454.0,345.0,,Crime Scene #596 - NY Open auto
+597,2026-12-11,US30,NY,1,0,40,0,41,7.0,243.0,,Crime Scene #597 - NY Open auto

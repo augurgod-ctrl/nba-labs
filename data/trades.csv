@@ -601,3 +601,5 @@ trade_id,date,symbol,session,regime,gravity,velocity,htf_bias,air_pocket,mae,mfe
 600,2026-12-11,US30,NY,1,0,43,0,41,6.0,244.0,,Crime Scene #600 - NY Open auto
 601,2026-12-14,US30,NY,1,0,35,-1,34,246.0,9.0,,Crime Scene #601 - NY Open auto
 602,2026-12-14,US30,NY,1,0,35,-1,34,246.0,9.0,,Crime Scene #602 - NY Open auto
+603,2026-12-14,US30,NY,1,0,33,-1,36,249.0,6.0,,Crime Scene #603 - NY Open auto
+604,2026-12-15,US30,NY,1,0,46,-1,60,535.0,24.0,,Crime Scene #604 - NY Open auto

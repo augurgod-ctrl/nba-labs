@@ -625,3 +625,5 @@ trade_id,date,symbol,session,regime,gravity,velocity,htf_bias,air_pocket,mae,mfe
 624,2026-12-18,US30,NY,5,0,39,1,42,53.0,415.0,,Crime Scene #624 - NY Open auto
 625,2026-12-18,US30,NY,5,0,36,1,40,53.0,415.0,,Crime Scene #625 - NY Open auto
 626,2026-12-21,US30,NY,2,70,77,1,50,85.0,145.0,,Crime Scene #626 - NY Open auto
+627,2026-12-18,US30,NY,5,0,36,1,40,53.0,415.0,,Crime Scene #627 - NY Open auto
+628,2026-12-21,US30,NY,2,70,77,1,50,85.0,145.0,,Crime Scene #628 - NY Open auto

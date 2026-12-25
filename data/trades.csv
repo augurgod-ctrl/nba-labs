@@ -643,3 +643,6 @@ trade_id,date,symbol,session,regime,gravity,velocity,htf_bias,air_pocket,mae,mfe
 642,2026-12-22,US30,NY,5,0,14,1,42,176.0,45.0,,Crime Scene #642 - NY Open auto
 643,2026-12-23,US30,NY,5,0,35,1,52,111.0,88.0,,Crime Scene #643 - NY Open auto
 644,2026-12-24,US30,NY,5,0,11,1,42,65.0,191.0,,Crime Scene #644 - NY Open auto
+645,2026-12-22,US30,NY,5,0,14,1,42,176.0,45.0,,Crime Scene #645 - NY Open auto
+646,2026-12-23,US30,NY,5,0,35,1,52,111.0,88.0,,Crime Scene #646 - NY Open auto
+647,2026-12-24,US30,NY,5,0,11,1,42,65.0,191.0,,Crime Scene #647 - NY Open auto
